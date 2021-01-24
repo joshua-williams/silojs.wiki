@@ -14,7 +14,7 @@ about
     |_our-mission
         |_index.html
 ```
-#Index File Mapping
+### Index File Mapping
 The Router will attempt to map url requests without a file extension by appending it with the 
 `.jsx` and `.html` file extension in that order. 
 
